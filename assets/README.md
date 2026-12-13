@@ -1,0 +1,1 @@
+atlas-malowany.webp: cyfrowy montaż własnych grafik wygenerowanych dla projektu; plansza-historyczna.webp: opcjonalny obraz z dostarczonego zdjęcia, tylko do użytku lokalnego do czasu weryfikacji praw. Pozostałe krainy są renderowane w SVG.
