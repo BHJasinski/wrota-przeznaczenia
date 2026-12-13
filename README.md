@@ -1,0 +1,2 @@
+# wrota-przeznaczenia
+wrota-przeznaczenia
